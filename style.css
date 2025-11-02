@@ -1,0 +1,91 @@
+/* ---------------------- Global ---------------------- */
+body {
+  font-family: 'Raleway', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+  text-align: center;
+}
+
+*, *::before, *::after {
+  box-sizing: inherit;
+}
+
+/* ---------------------- Header ---------------------- */
+header {
+  background-color: #67897E;
+  color: #fff;
+  padding: 1em 2em;
+}
+
+.header-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 1em;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ---------------------- Gallery ---------------------- */
+.gallery {
+  display: flex;
+  flex-direction: column; /* images stacked vertically */
+  align-items: center;
+  gap: 2em; /* space between images */
+  margin: 2em 0;
+}
+
+.gallery img {
+  width: 80%;
+  max-width: 600px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* ---------------------- Footer ---------------------- */
+footer {
+  margin-top: 2em;
+  padding: 1em;
+  background-color: #67897E;
+  color: #fff;
+}
+
+/* ---------------------- Responsive ---------------------- */
+@media (max-width: 700px) {
+  .gallery img {
+    width: 95%;
+  }
+
+  .header-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav {
+    margin-top: 10px;
+  }
+}
